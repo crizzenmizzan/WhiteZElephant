@@ -22,12 +22,12 @@
       border-radius: 50%;
       background: #0099ff; /* match your blue */
       margin: 0 auto 24px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 80px;
-      color: white;
-      /* Replace this div with your actual logo image later */
+      overflow: hidden;
+    }
+    .logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
     }
     h1 {
       font-size: 42px;
@@ -80,7 +80,9 @@
 <body>
 
   <div class="hero">
-    <div class="logo">🐘</div> <!-- Replace with <img src="your-logo.png" alt="WhiteZElephant"> -->
+    <div class="logo">
+      <img src="IMG_7427.jpeg" alt="WhiteZElephant logo">
+    </div>
     <h1>WhiteZElephant</h1>
     <p class="tagline">The gift is the ZEC from holding.<br>Don’t steal the liquidity pool.</p>
   </div>
